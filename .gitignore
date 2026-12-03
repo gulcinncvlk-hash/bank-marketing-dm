@@ -1,0 +1,14 @@
+# Sanal ortam ve Python önbellekleri
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Büyük eğitilmiş model dosyaları ve ara veriler
+outputs/models/
+data/processed/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
