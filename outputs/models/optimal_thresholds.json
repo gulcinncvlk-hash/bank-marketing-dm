@@ -1,0 +1,8 @@
+{
+  "Lojistik Regresyon": 0.21000000000000002,
+  "LinearSVC (Kalibre)": 0.14500000000000002,
+  "Random Forest": 0.22000000000000003,
+  "XGBoost": 0.435,
+  "LightGBM": 0.21500000000000002,
+  "MLP (Yapay Sinir Ağı)": 0.19
+}

@@ -1,0 +1,6 @@
+Karsilastirma,Lider_Dogru_Diger_Yanlis,Lider_Yanlis_Diger_Dogru,Ki_Kare_Istatistik,p_degeri,Anlamli_mi_005
+Random Forest vs XGBoost,28,39,1.4925,0.22182,Hayır (p >= 0.05)
+Random Forest vs LightGBM,46,52,0.2551,0.61351,Hayır (p >= 0.05)
+Random Forest vs MLP (Yapay Sinir Ağı),78,93,1.1462,0.28435,Hayır (p >= 0.05)
+Random Forest vs Lojistik Regresyon,139,103,5.062,0.02446,Evet (p < 0.05)
+Random Forest vs LinearSVC (Kalibre),145,76,20.9231,0.0,Evet (p < 0.05)

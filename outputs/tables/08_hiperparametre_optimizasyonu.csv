@@ -1,0 +1,7 @@
+Model,En_Iyi_CV_PR_AUC,Sure_sn,En_Iyi_Parametreler
+LightGBM,0.471,155.84,"{'subsample': 0.7, 'reg_lambda': 10.0, 'num_leaves': 45, 'n_estimators': 350, 'min_child_samples': 20, 'max_depth': -1, 'learning_rate': 0.03, 'colsample_bytree': 0.6, 'class_weight': None}"
+Random Forest,0.4701,124.42,"{'n_estimators': 200, 'min_samples_leaf': 15, 'max_features': 0.3, 'max_depth': 14, 'class_weight': None}"
+XGBoost,0.4697,64.03,"{'subsample': 0.8, 'scale_pos_weight': 3.0, 'reg_lambda': 10.0, 'n_estimators': 250, 'min_child_weight': 20, 'max_depth': 6, 'learning_rate': 0.02, 'colsample_bytree': 0.6}"
+MLP (Yapay Sinir Ağı),0.4575,205.94,"{'learning_rate_init': 0.001, 'hidden_layer_sizes': (64, 32), 'batch_size': 128, 'alpha': 0.05}"
+Lojistik Regresyon,0.4507,24.33,"{'C': 0.5, 'class_weight': None}"
+LinearSVC (Kalibre),0.4463,37.74,"{'estimator__C': 0.01, 'estimator__class_weight': None}"
